@@ -7,8 +7,6 @@
 
 <img src="./assets/stack.svg?v=3" width="100%" alt="My stack: Java, Python, TypeScript, React, Next.js, Node.js, Express, Google Cloud, Firebase, and Gemini API." />
 
-### 🚀 Things I've built
-
 | Project | What it does | Focus |
 | :--- | :--- | :--- |
 | [**ProjectRadar**](https://github.com/akash-raj-2006/ProjectRadar) <sub>*(Featured)*</sub> | AI project idea generator & mentor for final-year CSE/AI-ML students • [Live Demo](https://project-propel-x.lovable.app/) | GenAI + Education + Roadmap |
