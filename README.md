@@ -7,14 +7,6 @@
 
 <img src="./assets/stack.svg?v=3" width="100%" alt="My stack: Java, Python, TypeScript, React, Next.js, Node.js, Express, Google Cloud, Firebase, and Gemini API." />
 
-| Project | What it does | Focus |
-| :--- | :--- | :--- |
-| [**ProjectRadar**](https://github.com/akash-raj-2006/ProjectRadar) <sub>*(Featured)*</sub> | AI project idea generator & mentor for final-year CSE/AI-ML students • [Live Demo](https://project-propel-x.lovable.app/) | GenAI + Education + Roadmap |
-| [**Nocturne Journal**](https://github.com/akash-raj-2006/nocturne-journal) | Private AI journal built with Gemini API, Firebase & Google Cloud Run | GenAI + Cloud Run + Serverless |
-| [**JanSetu Connect**](https://github.com/akash-raj-2006/jansetu_connect) | Citizen-centric connectivity platform linking communities to public services • [Live Demo](https://jansetu-connect.vercel.app) | Full-Stack + Civic Tech |
-| [**ArenaMind**](https://github.com/akash-raj-2006/ArenaMind) | Real-time competitive quiz and knowledge intelligence platform • [Live Demo](https://arena-mind-rust.vercel.app) | Real-Time + Interactive Web |
-| [**DSA LeetCode**](https://github.com/akash-raj-2006/DSA_LeetCode_Questions) | Curated collection of LeetCode algorithmic solutions in Java for technical interviews | Java + Data Structures |
-
 <img src="./assets/id-dashboard.svg?v=4" width="100%" alt="Akash's builder ID and public telemetry dashboard. 50+ LeetCode problems, 9+ public repositories, 5+ shipped production projects. Featured project: ProjectRadar." />
 
 <img src="./assets/connect.svg?v=4" width="100%" alt="Let's build what's next. Connect on GitHub, LinkedIn, Instagram, LeetCode, or via direct email dispatch." />
